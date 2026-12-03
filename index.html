@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111312">
+  <meta name="description" content="BARDUCK. Авторские коктейли, джаз и вечера за барной стойкой. Меню и контакты бара.">
+  <title>BARDUCK | Вечер начинается с неожиданностей</title>
+  <link rel="icon" href="./assets/logo.png" type="image/png">
+  <link rel="preload" href="./assets/display.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <header class="masthead" id="top">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#top" aria-label="BARDUCK, в начало страницы">
+        <img src="./assets/logo.png" alt="" width="684" height="883">
+      </a>
+      <nav aria-label="Разделы сайта">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero shell" aria-labelledby="main-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Анимационная история бара</p>
+        <h1 id="main-title"><span>Не бардак.</span><span class="hero-accent">BARDUCK.</span></h1>
+        <p class="hero-description">Один гость, ИИ‑бармен и бокал, из-за которого обычный вечер пошёл не по плану.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="./assets/barduck.mp4" data-open-film><span class="play-icon" aria-hidden="true"></span> Смотреть ролик</a>
+          <a class="text-link" href="#menu">Открыть меню</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="hero-line hero-line-top" aria-hidden="true"></span>
+        <span class="hero-line hero-line-bottom" aria-hidden="true"></span>
+        <div class="site-motion hero-motion">
+          <img class="hero-logo" src="./assets/logo.png" alt="Логотип BARDUCK, утка в короне с бокалом" width="684" height="883" fetchpriority="high">
+          <video id="logo-motion" class="motion-video" data-motion-src="./assets/logo-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          <button class="motion-toggle" type="button" aria-controls="logo-motion" data-motion-label="анимацию логотипа" aria-label="Запустить анимацию логотипа" hidden><span class="play-icon" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div class="section-copy">
+          <h2 id="about-title">О нас</h2>
+          <p>В BARDUCK мы ставим джаз и смешиваем авторские коктейли. К бурбону добавляем яблоко и мёд, а к вишне подбираем пряный имбирь.</p>
+          <p>Заглядывай после работы или приходи с друзьями. У стойки можно выбрать что-то из барной карты или попросить бармена подобрать напиток под настроение.</p>
+        </div>
+        <div class="site-motion about-photo">
+          <img src="./assets/film-poster.webp" alt="Иллюстрация барной стойки BARDUCK" width="1200" height="1200" loading="lazy">
+          <video id="about-motion" class="motion-video" data-motion-src="./assets/about-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          <button class="motion-toggle" type="button" aria-controls="about-motion" data-motion-label="фрагмент о баре" aria-label="Запустить фрагмент о баре" hidden><span class="play-icon" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section shell" id="menu" aria-labelledby="menu-title">
+      <div class="menu-heading">
+        <p class="eyebrow"><span aria-hidden="true"></span> Меню</p>
+        <h2 id="menu-title">Барная карта</h2>
+      </div>
+
+      <div class="menu-tabs" hidden aria-label="Категории меню">
+        <button type="button" id="tab-cocktails" data-menu-tab="cocktails">Коктейли</button>
+        <button type="button" id="tab-zero" data-menu-tab="zero">Без алкоголя</button>
+        <button type="button" id="tab-bites" data-menu-tab="bites">Закуски</button>
+      </div>
+
+      <div class="menu-board">
+        <section class="menu-pane" id="menu-cocktails" aria-labelledby="label-cocktails">
+          <h3 class="category-title" id="label-cocktails">Коктейли</h3>
+          <article class="menu-item"><div><h4>Золотой клюв</h4><p>Бурбон, яблоко, лимон и капля мёда.</p></div><span class="price">590 ₽</span></article>
+          <article class="menu-item"><div><h4>Корона на льду</h4><p>Джин, сухой вермут и апельсиновая цедра.</p></div><span class="price">610 ₽</span></article>
+          <article class="menu-item"><div><h4>Режим шоу</h4><p>Тёмный ром, вишня и пряный имбирь.</p></div><span class="price">630 ₽</span></article>
+        </section>
+
+        <section class="menu-pane" id="menu-zero" aria-labelledby="label-zero">
+          <h3 class="category-title" id="label-zero">Без алкоголя</h3>
+          <article class="menu-item"><div><h4>Утиный лимонад</h4><p>Груша, лимон, розмарин и содовая.</p></div><span class="price">350 ₽</span></article>
+          <article class="menu-item"><div><h4>Цитрусовый джаз</h4><p>Грейпфрут, апельсин и имбирный тоник.</p></div><span class="price">390 ₽</span></article>
+          <article class="menu-item"><div><h4>Вишня в баре</h4><p>Вишнёвый морс, лайм и тёмный сироп.</p></div><span class="price">370 ₽</span></article>
+        </section>
+
+        <section class="menu-pane" id="menu-bites" aria-labelledby="label-bites">
+          <h3 class="category-title" id="label-bites">Закуски</h3>
+          <article class="menu-item"><div><h4>Чесночные гренки</h4><p>Хрустящий ржаной хлеб и сливочный соус.</p></div><span class="price">310 ₽</span></article>
+          <article class="menu-item"><div><h4>Картофель с паприкой</h4><p>Печёные дольки и копчёный томатный соус.</p></div><span class="price">390 ₽</span></article>
+          <article class="menu-item"><div><h4>Сырная тарелка</h4><p>Три сыра, виноград, мёд и орехи.</p></div><span class="price">580 ₽</span></article>
+        </section>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contacts" aria-labelledby="contacts-title">
+    <div class="shell contacts">
+      <div class="contacts-heading">
+        <h2 id="contacts-title">Контакты</h2>
+        <a class="to-top" href="#top" aria-label="Вернуться в начало страницы" title="В начало страницы"><span aria-hidden="true">↑</span></a>
+      </div>
+      <!-- Замените демонстрационные контакты и часы работы перед публикацией. -->
+      <dl class="contact-details">
+        <div>
+          <dt>Адрес</dt>
+          <dd>ул. Золотого Клюва, 7</dd>
+        </div>
+        <div>
+          <dt>Часы работы</dt>
+          <dd>Вс–чт с 17:00 до 00:00</dd>
+          <dd>Пт–сб с 17:00 до 02:00</dd>
+        </div>
+        <div>
+          <dt>Связаться с нами</dt>
+          <dd>+7 (000) 000-00-00</dd>
+          <dd>hello@barduck.example</dd>
+        </div>
+      </dl>
+    </div>
+  </footer>
+
+  <dialog class="player" aria-labelledby="player-title">
+    <div class="player-top">
+      <h2 id="player-title">BARDUCK · ролик</h2>
+      <button class="player-close" type="button" aria-label="Закрыть видео" autofocus>×</button>
+    </div>
+    <video controls playsinline preload="none" poster="./assets/film-poster.webp" width="1500" height="1500" aria-label="Ролик BARDUCK">
+      <source src="./assets/barduck.mp4" type="video/mp4">
+      <track kind="captions" src="./assets/captions.vtt" srclang="ru" label="Русский">
+      Ваш браузер не воспроизводит встроенное видео.
+    </video>
+    <a class="player-fallback text-link" href="./assets/barduck.mp4">Открыть MP4 отдельно</a>
+  </dialog>
+</body>
+</html>
